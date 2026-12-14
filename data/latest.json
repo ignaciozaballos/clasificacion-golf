@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:43:13.943338+00:00",
+  "generated_at": "2026-12-14T23:41:41.327975+00:00",
   "players": [
     {
       "id": "guillermo",
@@ -44,6 +44,20 @@
       "trend": "same"
     },
     {
+      "id": "andres",
+      "nombre": "ANDRES ZABALLOS PALOP",
+      "licencia": "LV02450613",
+      "handicap": 21.0,
+      "handicap_display": "21,0",
+      "estado": "Válido",
+      "ultima_modificacion": "2026-08-12",
+      "ultima_modificacion_display": "12-08-2026",
+      "error": null,
+      "rank": 4,
+      "prev_rank": null,
+      "trend": "new"
+    },
+    {
       "id": "javier_carbonell",
       "nombre": "JAVIER CARBONELL SAHUQUILLO",
       "licencia": "LV00965183",
@@ -53,9 +67,9 @@
       "ultima_modificacion": "2025-06-18",
       "ultima_modificacion_display": "18-06-2025",
       "error": null,
-      "rank": 4,
-      "prev_rank": 5,
-      "trend": "up"
+      "rank": 5,
+      "prev_rank": 4,
+      "trend": "down"
     },
     {
       "id": "carlos",
@@ -67,9 +81,9 @@
       "ultima_modificacion": "2024-08-04",
       "ultima_modificacion_display": "04-08-2024",
       "error": null,
-      "rank": 5,
-      "prev_rank": 6,
-      "trend": "up"
+      "rank": 6,
+      "prev_rank": 5,
+      "trend": "down"
     },
     {
       "id": "francisco_ceacero",
@@ -81,9 +95,9 @@
       "ultima_modificacion": "2026-08-06",
       "ultima_modificacion_display": "06-08-2026",
       "error": null,
-      "rank": 6,
-      "prev_rank": 7,
-      "trend": "up"
+      "rank": 7,
+      "prev_rank": 6,
+      "trend": "down"
     },
     {
       "id": "javier_martinez",
@@ -95,9 +109,9 @@
       "ultima_modificacion": "2026-11-23",
       "ultima_modificacion_display": "23-11-2026",
       "error": null,
-      "rank": 7,
-      "prev_rank": 8,
-      "trend": "up"
+      "rank": 8,
+      "prev_rank": 7,
+      "trend": "down"
     },
     {
       "id": "ignacio",
@@ -109,9 +123,9 @@
       "ultima_modificacion": "2026-11-23",
       "ultima_modificacion_display": "23-11-2026",
       "error": null,
-      "rank": 8,
-      "prev_rank": 9,
-      "trend": "up"
+      "rank": 9,
+      "prev_rank": 8,
+      "trend": "down"
     },
     {
       "id": "alvaro",
@@ -123,9 +137,9 @@
       "ultima_modificacion": "2026-09-27",
       "ultima_modificacion_display": "27-09-2026",
       "error": null,
-      "rank": 9,
-      "prev_rank": 10,
-      "trend": "up"
+      "rank": 10,
+      "prev_rank": 9,
+      "trend": "down"
     },
     {
       "id": "ignasi",
@@ -137,9 +151,9 @@
       "ultima_modificacion": "2025-03-30",
       "ultima_modificacion_display": "30-03-2025",
       "error": null,
-      "rank": 10,
-      "prev_rank": 11,
-      "trend": "up"
+      "rank": 11,
+      "prev_rank": 10,
+      "trend": "down"
     },
     {
       "id": "javier_rico",
@@ -151,9 +165,9 @@
       "ultima_modificacion": "2022-12-04",
       "ultima_modificacion_display": "04-12-2022",
       "error": null,
-      "rank": 11,
-      "prev_rank": 12,
-      "trend": "up"
+      "rank": 12,
+      "prev_rank": 11,
+      "trend": "down"
     },
     {
       "id": "pablo",
@@ -165,9 +179,9 @@
       "ultima_modificacion": "2025-05-25",
       "ultima_modificacion_display": "25-05-2025",
       "error": null,
-      "rank": 12,
-      "prev_rank": 13,
-      "trend": "up"
+      "rank": 13,
+      "prev_rank": 12,
+      "trend": "down"
     },
     {
       "id": "marcos",
@@ -179,9 +193,9 @@
       "ultima_modificacion": "2025-07-01",
       "ultima_modificacion_display": "01-07-2025",
       "error": null,
-      "rank": 13,
-      "prev_rank": 14,
-      "trend": "up"
+      "rank": 14,
+      "prev_rank": 13,
+      "trend": "down"
     },
     {
       "id": "juan_carlos",
@@ -193,23 +207,9 @@
       "ultima_modificacion": "2025-03-30",
       "ultima_modificacion_display": "30-03-2025",
       "error": null,
-      "rank": 14,
-      "prev_rank": 15,
-      "trend": "up"
-    },
-    {
-      "id": "andres",
-      "nombre": null,
-      "licencia": null,
-      "handicap": null,
-      "handicap_display": null,
-      "estado": null,
-      "ultima_modificacion": null,
-      "ultima_modificacion_display": null,
-      "error": "fallo de red o respuesta no válida de la API: HTTPSConnectionPool(host='rfegolf.es', port=443): Read timed out. (read timeout=30)",
-      "rank": null,
-      "prev_rank": 4,
-      "trend": "new"
+      "rank": 15,
+      "prev_rank": 14,
+      "trend": "down"
     }
   ]
 }
